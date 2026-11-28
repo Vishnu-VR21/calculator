@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="container">
+        <div class="display">
+          <input type="text" class="screen" value="0" readonly />
+        </div>
+        <button class="controller" onclick="getOperand('1')">1</button>
+        <button class="controller" onclick="getOperand('2')">2</button>
+        <button class="controller" onclick="getOperand('3')">3</button>
+        <button class="controller" onclick="getOperator('+')">+</button>
+
+        <button class="controller" onclick="getOperand('4')">4</button>
+        <button class="controller" onclick="getOperand('5')">5</button>
+        <button class="controller" onclick="getOperand('6')">6</button>
+        <button class="controller" onclick="getOperator('-')">-</button>
+
+        <button class="controller" onclick="getOperand('7')">7</button>
+        <button class="controller" onclick="getOperand('8')">8</button>
+        <button class="controller" onclick="getOperand('9')">9</button>
+        <button class="controller" onclick="getOperator('*')">*</button>
+
+        <button class="controller" onclick="getOperand('0')">0</button>
+        <button class="controller" onclick="clearDisplay()">C</button>
+        <button class="controller" onclick="operate()">=</button>
+        <button class="controller" onclick="getOperator('/')">/</button>
+      </div>
+
+      <script src="./script.js"></script>
+    </div>
+  </body>
+</html>

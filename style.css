@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    gap: 5px;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(250, 231, 209);
+}
+
+.display {
+    width: 400px;
+    height: 130px;
+}
+
+.screen {
+    width: 100%;
+    height: 100%;
+    border: 2px solid black;
+    outline: none;
+    border-radius: 10px;
+    text-align: right;
+    font-size: 48px;
+    color: black;
+    background-color: beige;
+}
+
+.controller {
+    width: calc((100% - 15px) / 4);
+    height: 92px;
+    border: 2px solid black;
+    border-radius: 55px;
+    outline: none;
+    background-color: rgb(255, 220, 175);
+    font-size: 28px;
+    color: azure;
+}
+
+.controller:hover {
+    background-color: blanchedalmond;
+    cursor: pointer;
+    color: black;
+}
